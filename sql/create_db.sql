@@ -2,7 +2,7 @@
 -- Autor: David Ruiz
 -- Fecha: Octubre de 2026
 -- Descripción: Script para crear la BD de Empleados
--- Se incluye en: iissi1/teoria/t10 (DDL) y t11
+-- Se incluye en: ez1/theory/t10 (DDL) y t11
 --
 
 DROP DATABASE IF EXISTS employees_db;
